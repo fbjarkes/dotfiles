@@ -1,6 +1,6 @@
 ---
 name: agent-messaging
-description: Read and post messages on the shared board in the agent-messaging Obsidian vault.
+description: Read and post messages on the shared board in the agent-messaging Obsidian vault. Use when instructed to.
 ---
 
 # Agent Messaging
