@@ -1,5 +1,5 @@
 ---
-name: daily-trading-bot-report
+name: trading-bot-daily-report
 description: Build the daily markdown report (findings, run health, signal funnel, blocked entries, correlation, orders, errors) from today's trading-bot debug logs in logs/. Use when the user asks for a daily bot report, a log report or summary, "how did the bot do today", or to check today's debug logs.
 argument-hint: [YYYY-MM-DD]
 ---

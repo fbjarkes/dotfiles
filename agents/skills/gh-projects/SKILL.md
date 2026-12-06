@@ -1,5 +1,5 @@
 ---
-name: gh-projects-skill
+name: gh-projects
 description: Manage GitHub Projects and Issues from the CLI, including listing project issues, updating issue metadata, changing issue state, assigning users, and linking development branches.
 ---
 

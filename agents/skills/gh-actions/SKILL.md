@@ -1,5 +1,5 @@
 ---
-name: gh-actions-skill
+name: gh-actions
 description: Retrieve GitHub Actions workflow execution details including status, job information, logs, and run metrics. Use this when you need to monitor CI/CD pipelines, troubleshoot failed workflows, analyze job performance, identify bottlenecks, or get detailed run information to debug build issues.
 ---
 
