@@ -1,5 +1,6 @@
 ---
 name: release-trading-bot
+disable-model-invocation: true
 description: trading-bot release workflow. Use when user asks to "do a release", "release a new version", or "cut a release" for the trading-bot Python project. Builds a release commit on develop (version bump + changelog) and squash-merges develop into main as a single release commit.
 ---
 

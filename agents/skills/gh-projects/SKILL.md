@@ -1,5 +1,6 @@
 ---
 name: gh-projects
+allowed-tools: Bash(gh:*)
 description: Manage GitHub Projects and Issues from the CLI, including listing project issues, updating issue metadata, changing issue state, assigning users, and linking development branches.
 ---
 
