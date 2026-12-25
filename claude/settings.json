@@ -10,7 +10,6 @@
       "Bash(curl:*)",
       "Bash(wget:*)",
       "Bash(ssh:*)",
-      "Bash(git push:*)",
       "Bash(git push --force:*)",
       "Bash(git reset --hard:*)",
       "Bash(git clean -f:*)",
@@ -18,8 +17,6 @@
       "Bash(git checkout --:*)",
       "Bash(git restore .:*)",
       "Bash(git branch -D:*)",
-      "Bash(gh stack push:*)",
-      "Bash(gh stack submit:*)",
       "Bash(gh stack sync:*)",
       "Bash(gh stack merge:*)"
     ],
