@@ -20,10 +20,12 @@
       "Bash(gh stack sync:*)",
       "Bash(gh stack merge:*)"
     ],
-    "ask": [
-      "WebFetch"
-    ],
-    "defaultMode": "auto"
+    "defaultMode": "auto",
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:code.claude.com)"
+    ]
   },
   "model": "opus",
   "hooks": {
