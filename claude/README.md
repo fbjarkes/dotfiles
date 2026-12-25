@@ -54,3 +54,18 @@ To turn skills on in a repo, add only what it needs to `.claude/settings.local.j
 - Keep repo-specific skills in the repo's `.agents/skills/`, with `.claude/skills` as a symlink to it.
 
 After installing a plugin at user level, set it to `false` in `~/.claude/settings.json` and turn it on where it is needed. Start a new session and check with `/context` (`/skill-doctor` shows cost and usage per skill).
+
+## MCP servers per folder
+
+Add MCP servers with local scope in the folders that need them, not with user scope, which loads their tools in every folder. This matters most for servers that can act on real accounts, such as `alpaca`, which can place orders and close positions.
+
+Run in the folder that needs the server:
+
+```sh
+claude mcp add -s local alpaca -e ALPACA_API_KEY=... -e ALPACA_SECRET_KEY=... -- uvx alpaca-mcp-server
+```
+
+- To limit a server that is already global, add it with `-s local` in each folder first, then run `claude mcp remove -s user <name>`.
+- Local scope belongs to the folder path, so another checkout of the same repo needs its own entry.
+- Local and user entries, including API keys, are stored in plain text in `~/.claude.json`. Never commit that file.
+- Check with `claude mcp list` in the folder.
