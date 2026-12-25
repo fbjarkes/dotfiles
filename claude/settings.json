@@ -58,10 +58,26 @@
     "command": "~/.claude/statusline.sh"
   },
   "enabledPlugins": {
-    "frontend-design@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": false,
     "pyright-lsp@claude-plugins-official": false,
     "skill-creator@claude-plugins-official": false,
-    "cc-plugin-you-should-know@builtin": true
+    "cc-plugin-you-should-know@builtin": true,
+    "aws-core@anthropic-plugin-directory": false,
+    "deploy-on-aws@anthropic-plugin-directory": false,
+    "aws-serverless@anthropic-plugin-directory": false,
+    "aws-agents@anthropic-plugin-directory": false,
+    "databases-on-aws@anthropic-plugin-directory": false,
+    "aws-data-analytics@anthropic-plugin-directory": false,
+    "migration-to-aws@anthropic-plugin-directory": false,
+    "sagemaker-ai@anthropic-plugin-directory": false,
+    "aws-startup-advisor-aws@anthropic-plugin-directory": false,
+    "aws-agents-for-devsecops@anthropic-plugin-directory": false,
+    "aws-transform@anthropic-plugin-directory": false,
+    "aws-context@anthropic-plugin-directory": false,
+    "aws-cost-audit@anthropic-plugin-directory": false,
+    "aws-cost-guard-cloud-cost-and-kubernetes-debugging@anthropic-plugin-directory": false,
+    "aws-startups-solution-architecture@anthropic-plugin-directory": false,
+    "diagram-design@diagram-design": false
   },
   "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
@@ -69,5 +85,18 @@
   "verbose": true,
   "switchModelsOnFlag": true,
   "showTurnDuration": false,
-  "skipAutoPermissionPrompt": true
+  "skipAutoPermissionPrompt": true,
+  "syncClaudeAiSkills": false,
+  "skillOverrides": {
+    "english-grammar-review": "user-invocable-only",
+    "mandarin-lessons": "user-invocable-only",
+    "spanish-lessons": "user-invocable-only",
+    "recipe-timeline": "user-invocable-only",
+    "logging-sucks": "user-invocable-only",
+    "prompt-engineer": "user-invocable-only",
+    "claude-approvals": "user-invocable-only",
+    "eval-builder": "user-invocable-only",
+    "plugin-authoring": "user-invocable-only",
+    "keybindings-help": "user-invocable-only"
+  }
 }

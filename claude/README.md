@@ -28,3 +28,29 @@ To enforce this, pin the marketplace to a reviewed commit in `settings.json`. Ne
   }
 }
 ```
+
+## Skills per repo
+
+Globally installed skills are off by default and turned on in the repos that need them. This keeps the skill list, which is loaded into every session, short.
+
+Global defaults in `~/.claude/settings.json`:
+
+- `enabledPlugins`: set every optional plugin to `false`.
+- `skillOverrides`: set personal and rarely used built-in skills to `"user-invocable-only"`. Claude doesn't see them, but `/name` still works.
+- `syncClaudeAiSkills`: `false`, so skills from claude.ai (`pdf`, `docx`, ...) are not loaded.
+
+To turn skills on in a repo, add only what it needs to `.claude/settings.local.json`:
+
+```json
+{
+  "enabledPlugins": { "aws-core@anthropic-plugin-directory": true },
+  "skillOverrides": { "prompt-engineer": "on" }
+}
+```
+
+- Use `.claude/settings.local.json` for personal choices. It is gitignored, so new worktrees don't get it. Use a committed `.claude/settings.json` if worktrees or other people need the setting.
+- Precedence: `settings.local.json`, then the repo's `settings.json`, then `~/.claude/settings.json`.
+- `skillOverrides` doesn't affect plugin skills: a plugin is on or off as a whole, including its MCP servers.
+- Keep repo-specific skills in the repo's `.agents/skills/`, with `.claude/skills` as a symlink to it.
+
+After installing a plugin at user level, set it to `false` in `~/.claude/settings.json` and turn it on where it is needed. Start a new session and check with `/context` (`/skill-doctor` shows cost and usage per skill).
